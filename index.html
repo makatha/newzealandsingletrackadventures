@@ -1471,19 +1471,10 @@ html body.home.home .et_pb_video_0 .et_pb_video_box iframe { width: 100% !import
 </div>
 </div>
 
-<div class="proto-bar" role="group" aria-label="Compare designs">
- <span class="info">Prototype · same layout, new styling</span>
- <button type="button" id="btnNew" aria-pressed="true">New design</button>
- <button type="button" id="btnOld" aria-pressed="false">Current look</button>
-</div>
+
 
 <script>
 {
- const link = document.getElementById('restyle');
- const bNew = document.getElementById('btnNew'), bOld = document.getElementById('btnOld');
- const set = (on) => { link.media = on ? 'all' : 'not all'; bNew.setAttribute('aria-pressed', on); bOld.setAttribute('aria-pressed', !on); };
- bNew.addEventListener('click', () => set(true));
- bOld.addEventListener('click', () => set(false));
 
  const bgs = ["img/hero1.jpg", "img/hero2.jpg", "img/hero3.jpg", "img/hero4.jpg", "img/hero5.jpg"]; const slideEl = document.querySelector('.et_pb_slide'); bgs.forEach((u) => { const im = new Image(); im.src = u; }); const slides = [["Ready to ride?", "Tackle New Zealand’s Most Iconic Single Tracks"], ["Ride Epic Trails", "Conquer New Zealand’s Hidden MTB Gems"], ["Discover the Heart of New Zealand’s Wilderness", "Join Our Guided MTB Adventures Through Untamed Landscapes"], ["Elevate Your MTB Experience", "Heli-Biking, Backcountry Huts, and the Best Trails on Earth"], ["Your Adventure Starts Here", "Get Ready for Unrivalled Mountain Biking in New Zealand"]];
  const title = document.getElementById('slideTitle'), txt = document.getElementById('slideText');
