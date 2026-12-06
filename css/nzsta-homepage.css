@@ -728,16 +728,6 @@ html body.home.home .et_pb_section_7 {
 	background: #f4f9fc !important;
 	padding: clamp(80px, 9vw, 120px) 0 !important;
 }
-/* faint contour lines behind the left column */
-html body.home.home .et_pb_section_7::before {
-	content: "";
-	position: absolute; top: 0; bottom: 0; left: 0; width: 45%; z-index: -1;
-	background: var(--nz-navy);
-	-webkit-mask: var(--nz-topo) center / 760px auto repeat;
-	mask: var(--nz-topo) center / 760px auto repeat;
-	opacity: .05;
-	pointer-events: none;
-}
 html body.home.home .et_pb_text_7 { text-align: left !important; position: relative; }
 
 /* Two columns on desktop: heading + Tripadvisor badge left, review slider right */
@@ -932,16 +922,6 @@ html body.home.home .et_pb_section_13 {
 	background: linear-gradient(115deg, var(--nz-navy) 0%, var(--nz-navy-2) 100%) !important;
 	padding: clamp(80px, 9vw, 130px) 0 clamp(90px, 10vw, 150px) !important;
 	border-width: 0 !important;
-}
-/* faint contour lines across the whole section */
-html body.home.home .et_pb_section_13::before {
-	content: "";
-	position: absolute; inset: 0; z-index: -1;
-	background: #fff;
-	-webkit-mask: var(--nz-topo) center / 760px auto repeat;
-	mask: var(--nz-topo) center / 760px auto repeat;
-	opacity: .06;
-	pointer-events: none;
 }
 /* big faint mountain ridge along the bottom */
 html body.home.home .et_pb_section_13::after {
