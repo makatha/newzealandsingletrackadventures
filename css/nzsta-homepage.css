@@ -302,6 +302,9 @@ html body.home.home #page-container .et-l--header .et_pb_section_0_tb_header .et
 	html body.home.home .et-l--header .et_pb_menu_0_tb_header .et_pb_menu__wrap,
 	html body.home.home .et-l--header .et_pb_menu_0_tb_header .et_pb_menu__menu,
 	html body.home.home .et-l--header .et_pb_menu_0_tb_header nav > ul { justify-content: center !important; text-align: center !important; }
+	html body.home.home .et-l--header .et_pb_menu_0_tb_header .sub-menu,
+	html body.home.home .et-l--header .et_pb_menu_0_tb_header .sub-menu li,
+	html body.home.home .et-l--header .et_pb_menu_0_tb_header .sub-menu a { text-align: left !important; justify-content: flex-start !important; }
 }
 
 /* Mobile & tablet header (Divi's hamburger menu, up to 980px) */
